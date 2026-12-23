@@ -1,5 +1,9 @@
 package fr.cours.info.tp.ferroviaire.cartographie.models;
 
+/**
+ * Représente une gare du réseau ferroviaire, identifiée par son nom
+ * et disposant d'un nombre de quais.
+ */
 public class Gare {
 
     private int nombreQuais;
